@@ -1,0 +1,4 @@
+# Copy to /etc/jmgo-wifi-fix/config and replace placeholders.
+TARGET=192.0.2.10:5555
+EXPECTED_MAC=00:00:00:00:00:00
+DEX=/etc/jmgo-wifi-fix/wifi-control.dex
